@@ -121,3 +121,7 @@ path = "LeetCode 75/Last Stone Weight/main.rs"
 [[bin]]
 name = "reverse_list"
 path = "Extra/Reverse Linked List/main.rs"
+
+[[bin]]
+name = "swap_nodes"
+path = "Extra/Swapping Nodes in a Linked List/main.rs"
