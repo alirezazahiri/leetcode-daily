@@ -125,3 +125,7 @@ path = "Extra/Reverse Linked List/main.rs"
 [[bin]]
 name = "swap_nodes"
 path = "Extra/Swapping Nodes in a Linked List/main.rs"
+
+[[bin]]
+name = "merge_nodes"
+path = "Extra/Merge Nodes in Between Zeros/main.rs"
