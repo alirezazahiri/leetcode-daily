@@ -133,3 +133,7 @@ path = "Extra/Merge Nodes in Between Zeros/main.rs"
 [[bin]]
 name = "get_decimal_value"
 path = "Extra/Convert Binary Number in a Linked List to Integer/main.rs"
+
+[[bin]]
+name = "middle_node"
+path = "Extra/Middle of The Linked List/main.rs"
