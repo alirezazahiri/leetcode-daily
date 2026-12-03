@@ -137,3 +137,7 @@ path = "Extra/Convert Binary Number in a Linked List to Integer/main.rs"
 [[bin]]
 name = "middle_node"
 path = "Extra/Middle of The Linked List/main.rs"
+
+[[bin]]
+name = "split_list_to_parts"
+path = "Extra/Split Linked List in Parts/main.rs"
