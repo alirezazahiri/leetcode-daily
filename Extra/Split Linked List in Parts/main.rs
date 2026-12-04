@@ -1,5 +1,3 @@
-use std::ops::Deref;
-
 #[derive(PartialEq, Eq, Clone, Debug)]
 pub struct ListNode {
     pub val: i32,
