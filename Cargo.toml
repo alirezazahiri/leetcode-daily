@@ -145,3 +145,7 @@ path = "Extra/Split Linked List in Parts/main.rs"
 [[bin]]
 name = "nodes_between_critical_points"
 path = "Extra/Find the Minimum and Maximum Number of Nodes Between Critical Points/main.rs"
+
+[[bin]]
+name = "design_browser_history"
+path = "Daily Challenges/Design Browser History/main.rs"
