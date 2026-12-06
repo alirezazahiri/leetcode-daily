@@ -149,3 +149,7 @@ path = "Extra/Find the Minimum and Maximum Number of Nodes Between Critical Poin
 [[bin]]
 name = "design_browser_history"
 path = "Daily Challenges/Design Browser History/main.rs"
+
+[[bin]]
+name = "search_bst"
+path = "Extra/Search in a Binary Search Tree/main.rs"
