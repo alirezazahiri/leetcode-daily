@@ -153,3 +153,7 @@ path = "Daily Challenges/Design Browser History/main.rs"
 [[bin]]
 name = "search_bst"
 path = "Extra/Search in a Binary Search Tree/main.rs"
+
+[[bin]]
+name = "find_target"
+path = "Daily Challenges/Two Sum IV - Input is a BST/main.rs"
