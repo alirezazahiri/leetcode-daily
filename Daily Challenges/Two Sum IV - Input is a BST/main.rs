@@ -24,7 +24,6 @@ fn find_target(root: Option<Rc<RefCell<TreeNode>>>, k: i32) -> bool {
     let mut visited = HashSet::<i32>::new();
 
     fn dfs(node: Option<Rc<RefCell<TreeNode>>>, visited: &mut HashSet<i32>, k: i32) -> bool {
-        println!("node {:?}", node.as_ref().map(|node| node.borrow().val));
         if !node.is_none() {
             let Some(result) = node.map(|node| {
                 let borrowed = node.borrow();

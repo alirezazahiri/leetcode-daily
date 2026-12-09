@@ -157,3 +157,8 @@ path = "Extra/Search in a Binary Search Tree/main.rs"
 [[bin]]
 name = "find_target"
 path = "Daily Challenges/Two Sum IV - Input is a BST/main.rs"
+
+
+[[bin]]
+name = "get_minimum_difference"
+path = "Daily Challenges/Minimum Absolute Difference in BST/main.rs"
