@@ -76,7 +76,6 @@ function minTime(n: number, edges: number[][], hasApple: boolean[]): number {
     }
   };
   dfs(root);
-  console.log(d);
   return d;
 }
 
